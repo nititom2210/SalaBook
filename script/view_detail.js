@@ -2,8 +2,8 @@
 const hallsData = {
   A: {
     id: 1,
-    name: "Sala A",
-    location: "📍 Near main gate",
+    name: "Naiyang temple Hall",
+    location: "📍 Near phuket airport",
     address: "123 Main Gate Rd, Bangkok",
     coords: { lat: 13.7563, lng: 100.5018 },
     capacity: 100,
@@ -40,7 +40,7 @@ const hallsData = {
     coords: { lat: 13.7367, lng: 100.5232 },
     capacity: 120,
     costPerDay: 4200,
-    description: "Air-conditioned hall with modern facilities. This contemporary hall offers comfort with climate control and updated amenities, ensuring a pleasant experience for all attendees regardless of weather conditions.",
+    description: "Air-conditioned hall with modern facilities. Ensuring a pleasant experience for all attendees regardless of weather conditions.",
     overview: "Modern hall with AC and contemporary fixtures for comfortable events year-round.",
     suitableFor: " community ceremonies.",
     facilities: "Air conditioning, projector, microphone, stage lighting, accessible entrance.",

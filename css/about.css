@@ -29,7 +29,15 @@ main {
   background: #fff;
   border-radius: 10px;
   box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+  transition: box-shadow 0.3s ease;
 }
+
+/* Hover effect for main box */
+main:hover {
+  box-shadow: 0 6px 12px rgba(0,0,0,0.28);
+}
+
+/* Back Button */
 .back-btn {
     background: none;
     border: none;
@@ -43,9 +51,24 @@ main {
     align-items: center;
 }
 
+/* Back button hover */
+.back-btn:hover {
+  color: #b48a3b;
+  transform: translateX(-3px);
+}
+
 /* Sections */
 section {
   padding: 20px;
+  transition: background 0.3s ease, transform 0.3s ease;
+  border-radius: 8px;
+}
+
+/* Hover effect on section blocks */
+section:hover {
+  background: #faf7ef;
+  transform: translateY(-3px);
+  box-shadow: 0 3px 8px rgba(0,0,0,0.15);
 }
 
 h2 {

@@ -6,7 +6,7 @@
 
 return [
     'host' => 'localhost',
-    'dbname' => 'salabook-demo',
+    'dbname' => 'salabook-main',
     'username' => 'root',
     'password' => 'root', // Default MAMP password, change if needed
     'charset' => 'utf8mb4',
